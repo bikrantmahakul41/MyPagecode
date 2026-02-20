@@ -1,0 +1,10 @@
+com/example/entity/CartItem.class
+com/example/repository/UserRepository.class
+com/example/repository/ProductRepository.class
+com/example/repository/CartItemRepository.class
+com/example/controller/CartController.class
+com/example/entity/Product.class
+com/example/controller/ProductController.class
+com/example/ShopApplication.class
+com/example/controller/UserController.class
+com/example/entity/User.class
